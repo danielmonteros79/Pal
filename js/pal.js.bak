@@ -1,0 +1,8 @@
+function desconectar(){
+		if(confirm('Desea abandonar la sesion? si tiene productos en su carro los perdera.')){
+			location='?op=desconectar';
+	}
+}	
+function comprar_de_nuevo(){
+	
+}	
